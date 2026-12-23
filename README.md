@@ -1,5 +1,7 @@
 # hashpwn
 
+> ***Even Secrets Leave Fingerprints.***
+
 [![CI](https://github.com/G4MEOVER18/hashpwn/actions/workflows/python-lint.yml/badge.svg)](https://github.com/G4MEOVER18/hashpwn/actions/workflows/python-lint.yml)
 
 **Hash-Identifikations- und Cracking-Tool für Security-Researcher**
@@ -14,6 +16,8 @@ Reines Python-Stdlib-Tool, inspiriert von:
 ---
 
 ## Features
+
+> *The Anatomy of a Digital Fingerprint.*
 
 - Automatische Hash-Erkennung (35+ Typen via Regex)
 - Dictionary-Angriff (MD5, SHA1, SHA256, SHA512, NTLM, LM, BLAKE2, …)
@@ -288,3 +292,7 @@ Siehe [LICENSE](LICENSE)
 ## Preview
 
 ![CLI Preview](docs/screenshots/preview.png)
+
+---
+
+<p align="center"><em>One Hash. Many Questions.</em></p>
